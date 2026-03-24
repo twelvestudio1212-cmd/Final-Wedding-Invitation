@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Wedding of Hera & Ahmad</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body, html {
+            height: 100%;
+            margin: 0;
+            background-color: #f8f9fa;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .video-container {
+            max-width: 500px; /* Ukuran maksimal lebar layar (seperti tampilan HP) */
+            margin: 0 auto;
+            position: relative;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            background: #fff;
+        }
+
+        video {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .content-overlay {
+            padding: 20px;
+            text-align: center;
+        }
+
+        .btn-whatsapp {
+            background-color: #25d366;
+            color: white;
+            border-radius: 50px;
+            padding: 10px 25px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .btn-whatsapp:hover {
+            background-color: #128c7e;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container-fluid p-0">
+    <div class="video-container">
+        <video id="weddingVideo" controls autoplay loop muted playsinline>
+            <source src="The Wedding of Hera & Ahmad-3.mp4" type="video/mp4">
+            Browser Anda tidak mendukung tag video.
+        </video>
+
+        <div class="content-overlay">
+            <h2 class="mt-3">Hera & Ahmad</h2>
+            <p class="text-muted">01 April 2026</p>
+            <hr>
+            <p>Klik tombol di bawah untuk mengirimkan ucapan & do'a:</p>
+            <a href="https://wa.me/628131545691" class="btn-whatsapp" target="_blank">
+                Kirim Ucapan via WhatsApp
+            </a>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Script untuk mencoba autoplay dengan suara (beberapa browser memblokir autoplay bersuara)
+    window.addEventListener('load', function() {
+        var video = document.getElementById('weddingVideo');
+        video.muted = false; // Mencoba menyalakan suara otomatis
+    });
+</script>
+
+</body>
+</html>
